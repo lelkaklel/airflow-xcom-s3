@@ -4,7 +4,8 @@ import io
 import pandas as pd
 
 from typing import Any
-from airflow.models.xcom import BaseXCom
+# from airflow.models.xcom import BaseXCom
+from airflow.sdk.bases.xcom import BaseXCom
 from airflow.providers.amazon.aws.hooks.s3 import S3Hook
 import logging
 
